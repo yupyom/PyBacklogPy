@@ -1,0 +1,3565 @@
+
+<!doctype html>
+<html lang="ja" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Backlog API v2 用 Python ラッパーライブラリ">
+      
+      
+      
+      
+        <link rel="prev" href="../document/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.0.24">
+    
+    
+      
+        <title>その他のモジュール - PyBacklogPy V2</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../../assets/stylesheets/modern/main.28978c9b.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/modern/palette.dfe2e883.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,a=__md_scope)=>JSON.parse(t.getItem(a.pathname+"."+e)),__md_set=(e,t,a=localStorage,_=__md_scope)=>{try{a.setItem(_.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          コンテンツにスキップ
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="ヘッダー">
+    <a href="../.." title="PyBacklogPy V2" class="md-header__button md-logo" aria-label="PyBacklogPy V2" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 7v14M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            PyBacklogPy V2
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              その他のモジュール
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="ダークモードに切替"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="ダークモードに切替" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="ライトモードに切替"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="ライトモードに切替" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="検索">
+  <button type="button" class="md-search__button">
+    検索
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="ナビゲーション" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="PyBacklogPy V2" class="md-nav__button md-logo" aria-label="PyBacklogPy V2" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 7v14M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+
+    </a>
+    PyBacklogPy V2
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-rocket" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+    ホーム
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../getting-started/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 7v14M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+    はじめに
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-library" viewBox="0 0 24 24"><path d="m16 6 4 14M12 6v14M8 8v12M4 4v16"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+    API リファレンス
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    API リファレンス
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../space/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Space（スペース）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../user/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User（ユーザー）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../project/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Project（プロジェクト）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../issue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Issue（課題）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../wiki/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wiki
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../git/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Git リポジトリ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pullrequest/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PullRequest（プルリクエスト）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../notification/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notification（お知らせ）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../star/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Star（スター）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../watch/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Watch（ウォッチ）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../document/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Document（ドキュメント）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    その他
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    その他
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="目次">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目次
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#activity" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Activity（アクティビティ）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Activity（アクティビティ）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_activity" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_activity
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#attachment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Attachment（添付ファイル）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Attachment（添付ファイル）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#post_attachment_file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        post_attachment_file
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ratelimit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        RateLimit（レート制限）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="RateLimit（レート制限）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_rate_limit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_rate_limit
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#category" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Category（カテゴリー）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Category（カテゴリー）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_category_list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_category_list
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#add_category" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        add_category
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#update_category" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        update_category
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_category" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_category
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#customfield" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CustomField（カスタムフィールド）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="CustomField（カスタムフィールド）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#customfield_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CustomField クラス
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="CustomField クラス">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_custom_field_list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_custom_field_list
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#add_custom_field" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        add_custom_field
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#update_custom_field" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        update_custom_field
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_custom_field" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_custom_field
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#listtypecustomfield" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ListTypeCustomField クラス
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="ListTypeCustomField クラス">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#add_list_item_for_list_type_custom_field" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        add_list_item_for_list_type_custom_field
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#update_list_item_for_list_type_custom_field" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        update_list_item_for_list_type_custom_field
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_list_item_for_list_type_custom_field" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_list_item_for_list_type_custom_field
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#licence" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Licence（ライセンス）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Licence（ライセンス）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_licence" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_licence
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#priority" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Priority（優先度）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Priority（優先度）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_priority_list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_priority_list
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resolution" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resolution（完了理由）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Resolution（完了理由）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_resolution_list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_resolution_list
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sharedfile" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SharedFile（共有ファイル）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="SharedFile（共有ファイル）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_list_of_shared_files" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_list_of_shared_files
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_file
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Status（状態）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Status（状態）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#add_status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        add_status
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#update_status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        update_status
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_status
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#update_order_of_status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        update_order_of_status
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#team" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Team（チーム）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Team（チーム）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_list_of_teams" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_list_of_teams
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_team" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_team
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#add_team" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        add_team
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#update_team" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        update_team
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_team" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_team
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_team_icon" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_team_icon
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Version（バージョン / マイルストーン）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Version（バージョン &#x2f; マイルストーン）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_version_milestone_list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_version_milestone_list
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#add_version_milestone" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        add_version_milestone
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#update_version_milestone" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        update_version_milestone
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_version
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#webhook" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Webhook（ウェブフック）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Webhook（ウェブフック）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_list_of_webhooks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_list_of_webhooks
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_webhook" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_webhook
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#add_webhook" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        add_webhook
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#update_webhook" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        update_webhook
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_webhook" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_webhook
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="目次">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目次
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#activity" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Activity（アクティビティ）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Activity（アクティビティ）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_activity" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_activity
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#attachment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Attachment（添付ファイル）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Attachment（添付ファイル）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#post_attachment_file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        post_attachment_file
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ratelimit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        RateLimit（レート制限）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="RateLimit（レート制限）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_rate_limit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_rate_limit
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#category" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Category（カテゴリー）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Category（カテゴリー）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_category_list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_category_list
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#add_category" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        add_category
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#update_category" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        update_category
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_category" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_category
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#customfield" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CustomField（カスタムフィールド）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="CustomField（カスタムフィールド）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#customfield_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CustomField クラス
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="CustomField クラス">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_custom_field_list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_custom_field_list
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#add_custom_field" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        add_custom_field
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#update_custom_field" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        update_custom_field
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_custom_field" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_custom_field
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#listtypecustomfield" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ListTypeCustomField クラス
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="ListTypeCustomField クラス">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#add_list_item_for_list_type_custom_field" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        add_list_item_for_list_type_custom_field
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#update_list_item_for_list_type_custom_field" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        update_list_item_for_list_type_custom_field
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_list_item_for_list_type_custom_field" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_list_item_for_list_type_custom_field
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#licence" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Licence（ライセンス）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Licence（ライセンス）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_licence" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_licence
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#priority" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Priority（優先度）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Priority（優先度）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_priority_list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_priority_list
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resolution" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resolution（完了理由）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Resolution（完了理由）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_resolution_list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_resolution_list
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sharedfile" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SharedFile（共有ファイル）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="SharedFile（共有ファイル）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_list_of_shared_files" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_list_of_shared_files
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_file
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Status（状態）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Status（状態）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#add_status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        add_status
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#update_status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        update_status
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_status
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#update_order_of_status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        update_order_of_status
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#team" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Team（チーム）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Team（チーム）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_list_of_teams" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_list_of_teams
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_team" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_team
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#add_team" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        add_team
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#update_team" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        update_team
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_team" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_team
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_team_icon" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_team_icon
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Version（バージョン / マイルストーン）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Version（バージョン &#x2f; マイルストーン）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_version_milestone_list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_version_milestone_list
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#add_version_milestone" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        add_version_milestone
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#update_version_milestone" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        update_version_milestone
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_version
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#webhook" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Webhook（ウェブフック）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Webhook（ウェブフック）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_list_of_webhooks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_list_of_webhooks
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_webhook" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_webhook
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#add_webhook" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        add_webhook
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#update_webhook" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        update_webhook
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_webhook" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_webhook
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+<h1 id="_1">その他のモジュール<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<p>小規模なモジュールのリファレンスをまとめています。</p>
+<hr />
+<h2 id="activity">Activity（アクティビティ）<a class="headerlink" href="#activity" title="Permanent link">&para;</a></h2>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pybacklogpy.Activity</span><span class="w"> </span><span class="kn">import</span> <span class="n">Activity</span>
+</span></code></pre></div>
+<h3 id="get_activity">get_activity<a class="headerlink" href="#get_activity" title="Permanent link">&para;</a></h3>
+<p>アクティビティ情報を取得します。</p>
+<ul>
+<li><strong>API</strong>: <code>GET /api/v2/activities/:activityId</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/get-activity/">get-activity</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>activity_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">アクティビティのID</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="attachment">Attachment（添付ファイル）<a class="headerlink" href="#attachment" title="Permanent link">&para;</a></h2>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pybacklogpy.Attachment</span><span class="w"> </span><span class="kn">import</span> <span class="n">Attachment</span>
+</span></code></pre></div>
+<h3 id="post_attachment_file">post_attachment_file<a class="headerlink" href="#post_attachment_file" title="Permanent link">&para;</a></h3>
+<p>添付ファイルを送信します。課題やコメントに添付する前に、このAPIでファイルをアップロードします。</p>
+<ul>
+<li><strong>API</strong>: <code>POST /api/v2/space/attachment</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/post-attachment-file/">post-attachment-file</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>filepath</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">アップロードするファイルのパス</td>
+</tr>
+</tbody>
+</table>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="n">attachment</span> <span class="o">=</span> <span class="n">Attachment</span><span class="p">(</span><span class="n">config</span><span class="p">)</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="n">response</span> <span class="o">=</span> <span class="n">attachment</span><span class="o">.</span><span class="n">post_attachment_file</span><span class="p">(</span><span class="s1">&#39;/path/to/file.pdf&#39;</span><span class="p">)</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="c1"># レスポンスに含まれる id を課題追加等で使用</span>
+</span></code></pre></div>
+<hr />
+<h2 id="ratelimit">RateLimit（レート制限）<a class="headerlink" href="#ratelimit" title="Permanent link">&para;</a></h2>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pybacklogpy.RateLimit</span><span class="w"> </span><span class="kn">import</span> <span class="n">RateLimit</span>
+</span></code></pre></div>
+<h3 id="get_rate_limit">get_rate_limit<a class="headerlink" href="#get_rate_limit" title="Permanent link">&para;</a></h3>
+<p>レート制限情報を取得します。</p>
+<ul>
+<li><strong>API</strong>: <code>GET /api/v2/rateLimit</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/get-rate-limit/">get-rate-limit</a></li>
+</ul>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="n">rate_limit</span> <span class="o">=</span> <span class="n">RateLimit</span><span class="p">(</span><span class="n">config</span><span class="p">)</span>
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="n">response</span> <span class="o">=</span> <span class="n">rate_limit</span><span class="o">.</span><span class="n">get_rate_limit</span><span class="p">()</span>
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="nb">print</span><span class="p">(</span><span class="n">response</span><span class="o">.</span><span class="n">json</span><span class="p">())</span>
+</span></code></pre></div>
+<hr />
+<h2 id="category">Category（カテゴリー）<a class="headerlink" href="#category" title="Permanent link">&para;</a></h2>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pybacklogpy.Category</span><span class="w"> </span><span class="kn">import</span> <span class="n">Category</span>
+</span></code></pre></div>
+<h3 id="get_category_list">get_category_list<a class="headerlink" href="#get_category_list" title="Permanent link">&para;</a></h3>
+<p>カテゴリー一覧を取得します。</p>
+<ul>
+<li><strong>API</strong>: <code>GET /api/v2/projects/:projectIdOrKey/categories</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/get-category-list/">get-category-list</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="add_category">add_category<a class="headerlink" href="#add_category" title="Permanent link">&para;</a></h3>
+<p>カテゴリーを追加します。</p>
+<ul>
+<li><strong>API</strong>: <code>POST /api/v2/projects/:projectIdOrKey/categories</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/add-category/">add-category</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>name</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">カテゴリー名</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="update_category">update_category<a class="headerlink" href="#update_category" title="Permanent link">&para;</a></h3>
+<p>カテゴリー情報を更新します。</p>
+<ul>
+<li><strong>API</strong>: <code>PATCH /api/v2/projects/:projectIdOrKey/categories/:categoryId</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/update-category/">update-category</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>category_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">カテゴリーのID</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>name</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">カテゴリー名</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="delete_category">delete_category<a class="headerlink" href="#delete_category" title="Permanent link">&para;</a></h3>
+<p>カテゴリーを削除します。</p>
+<ul>
+<li><strong>API</strong>: <code>DELETE /api/v2/projects/:projectIdOrKey/categories/:categoryId</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/delete-category/">delete-category</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>category_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">カテゴリーのID</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="customfield">CustomField（カスタムフィールド）<a class="headerlink" href="#customfield" title="Permanent link">&para;</a></h2>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pybacklogpy.CustomField</span><span class="w"> </span><span class="kn">import</span> <span class="n">CustomField</span><span class="p">,</span> <span class="n">ListTypeCustomField</span>
+</span></code></pre></div>
+<h3 id="customfield_1">CustomField クラス<a class="headerlink" href="#customfield_1" title="Permanent link">&para;</a></h3>
+<h4 id="get_custom_field_list">get_custom_field_list<a class="headerlink" href="#get_custom_field_list" title="Permanent link">&para;</a></h4>
+<p>カスタム属性一覧を取得します。</p>
+<ul>
+<li><strong>API</strong>: <code>GET /api/v2/projects/:projectIdOrKey/customFields</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/get-custom-field-list/">get-custom-field-list</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h4 id="add_custom_field">add_custom_field<a class="headerlink" href="#add_custom_field" title="Permanent link">&para;</a></h4>
+<p>カスタム属性を追加します。</p>
+<ul>
+<li><strong>API</strong>: <code>POST /api/v2/projects/:projectIdOrKey/customFields</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/add-custom-field/">add-custom-field</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>type_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">カスタム属性の形式(1-6)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>name</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">カスタム属性の名前</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>applicable_issue_types</code></td>
+<td style="text-align: left;"><code>List[int]</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">対象の種別ID</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>description</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">カスタム属性の説明</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>required</code></td>
+<td style="text-align: left;"><code>bool</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">必須かどうか</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h4 id="update_custom_field">update_custom_field<a class="headerlink" href="#update_custom_field" title="Permanent link">&para;</a></h4>
+<p>カスタム属性を更新します。</p>
+<ul>
+<li><strong>API</strong>: <code>PATCH /api/v2/projects/:projectIdOrKey/customFields/:customFieldId</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/update-custom-field/">update-custom-field</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>custom_field_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">カスタム属性のID</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>name</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">カスタム属性の名前</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>applicable_issue_types</code></td>
+<td style="text-align: left;"><code>List[int]</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">対象の種別ID</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>description</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">カスタム属性の説明</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>required</code></td>
+<td style="text-align: left;"><code>bool</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">必須かどうか</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h4 id="delete_custom_field">delete_custom_field<a class="headerlink" href="#delete_custom_field" title="Permanent link">&para;</a></h4>
+<p>カスタム属性を削除します。</p>
+<ul>
+<li><strong>API</strong>: <code>DELETE /api/v2/projects/:projectIdOrKey/customFields/:customFieldId</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/delete-custom-field/">delete-custom-field</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>custom_field_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">カスタム属性のID</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="listtypecustomfield">ListTypeCustomField クラス<a class="headerlink" href="#listtypecustomfield" title="Permanent link">&para;</a></h3>
+<h4 id="add_list_item_for_list_type_custom_field">add_list_item_for_list_type_custom_field<a class="headerlink" href="#add_list_item_for_list_type_custom_field" title="Permanent link">&para;</a></h4>
+<p>リスト形式カスタム属性にリスト項目を追加します。</p>
+<ul>
+<li><strong>API</strong>: <code>POST /api/v2/projects/:projectIdOrKey/customFields/:customFieldId/items</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/add-list-item-for-list-type-custom-field/">add-list-item-for-list-type-custom-field</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>custom_field_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">カスタム属性のID</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>name</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">リスト項目の名前</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h4 id="update_list_item_for_list_type_custom_field">update_list_item_for_list_type_custom_field<a class="headerlink" href="#update_list_item_for_list_type_custom_field" title="Permanent link">&para;</a></h4>
+<p>リスト形式カスタム属性のリスト項目を更新します。</p>
+<ul>
+<li><strong>API</strong>: <code>PATCH /api/v2/projects/:projectIdOrKey/customFields/:customFieldId/items/:itemId</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/update-list-item-for-list-type-custom-field/">update-list-item-for-list-type-custom-field</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>custom_field_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">カスタム属性のID</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>item_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">リスト項目のID</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>name</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">リスト項目の名前</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h4 id="delete_list_item_for_list_type_custom_field">delete_list_item_for_list_type_custom_field<a class="headerlink" href="#delete_list_item_for_list_type_custom_field" title="Permanent link">&para;</a></h4>
+<p>リスト形式カスタム属性のリスト項目を削除します。</p>
+<ul>
+<li><strong>API</strong>: <code>DELETE /api/v2/projects/:projectIdOrKey/customFields/:customFieldId/items/:itemId</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/delete-list-item-for-list-type-custom-field/">delete-list-item-for-list-type-custom-field</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>custom_field_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">カスタム属性のID</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>item_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">リスト項目のID</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="licence">Licence（ライセンス）<a class="headerlink" href="#licence" title="Permanent link">&para;</a></h2>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pybacklogpy.Licence</span><span class="w"> </span><span class="kn">import</span> <span class="n">Licence</span>
+</span></code></pre></div>
+<h3 id="get_licence">get_licence<a class="headerlink" href="#get_licence" title="Permanent link">&para;</a></h3>
+<p>ライセンス情報を取得します。</p>
+<ul>
+<li><strong>API</strong>: <code>GET /api/v2/space/licence</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/get-licence/">get-licence</a></li>
+</ul>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="n">licence</span> <span class="o">=</span> <span class="n">Licence</span><span class="p">(</span><span class="n">config</span><span class="p">)</span>
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="n">response</span> <span class="o">=</span> <span class="n">licence</span><span class="o">.</span><span class="n">get_licence</span><span class="p">()</span>
+</span></code></pre></div>
+<hr />
+<h2 id="priority">Priority（優先度）<a class="headerlink" href="#priority" title="Permanent link">&para;</a></h2>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pybacklogpy.Priority</span><span class="w"> </span><span class="kn">import</span> <span class="n">Priority</span>
+</span></code></pre></div>
+<h3 id="get_priority_list">get_priority_list<a class="headerlink" href="#get_priority_list" title="Permanent link">&para;</a></h3>
+<p>優先度一覧を取得します。</p>
+<ul>
+<li><strong>API</strong>: <code>GET /api/v2/priorities</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/get-priority-list/">get-priority-list</a></li>
+</ul>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="n">priority</span> <span class="o">=</span> <span class="n">Priority</span><span class="p">(</span><span class="n">config</span><span class="p">)</span>
+</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="n">response</span> <span class="o">=</span> <span class="n">priority</span><span class="o">.</span><span class="n">get_priority_list</span><span class="p">()</span>
+</span></code></pre></div>
+<hr />
+<h2 id="resolution">Resolution（完了理由）<a class="headerlink" href="#resolution" title="Permanent link">&para;</a></h2>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pybacklogpy.Resolution</span><span class="w"> </span><span class="kn">import</span> <span class="n">Resolution</span>
+</span></code></pre></div>
+<h3 id="get_resolution_list">get_resolution_list<a class="headerlink" href="#get_resolution_list" title="Permanent link">&para;</a></h3>
+<p>完了理由一覧を取得します。</p>
+<ul>
+<li><strong>API</strong>: <code>GET /api/v2/resolutions</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/get-resolution-list/">get-resolution-list</a></li>
+</ul>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="n">resolution</span> <span class="o">=</span> <span class="n">Resolution</span><span class="p">(</span><span class="n">config</span><span class="p">)</span>
+</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="n">response</span> <span class="o">=</span> <span class="n">resolution</span><span class="o">.</span><span class="n">get_resolution_list</span><span class="p">()</span>
+</span></code></pre></div>
+<hr />
+<h2 id="sharedfile">SharedFile（共有ファイル）<a class="headerlink" href="#sharedfile" title="Permanent link">&para;</a></h2>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pybacklogpy.SharedFile</span><span class="w"> </span><span class="kn">import</span> <span class="n">SharedFile</span>
+</span></code></pre></div>
+<h3 id="get_list_of_shared_files">get_list_of_shared_files<a class="headerlink" href="#get_list_of_shared_files" title="Permanent link">&para;</a></h3>
+<p>共有ファイル一覧を取得します。</p>
+<ul>
+<li><strong>API</strong>: <code>GET /api/v2/projects/:projectIdOrKey/files/metadata/:path</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/get-list-of-shared-files/">get-list-of-shared-files</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>path</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">ディレクトリのパス</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>order</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"><code>"asc"</code> / <code>"desc"</code>（デフォルト）</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>offset</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">オフセット</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>count</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">取得上限(1-100)。デフォルト: 20</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>sort</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">ソート属性</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="get_file">get_file<a class="headerlink" href="#get_file" title="Permanent link">&para;</a></h3>
+<p>共有ファイルをダウンロードします。</p>
+<ul>
+<li><strong>API</strong>: <code>GET /api/v2/projects/:projectIdOrKey/files/:sharedFileId</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/get-file/">get-file</a></li>
+<li><strong>戻り値</strong>: <code>Tuple[str, Response]</code>（保存先パス, レスポンス）</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>shared_file_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">共有ファイルのID</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="status">Status（状態）<a class="headerlink" href="#status" title="Permanent link">&para;</a></h2>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pybacklogpy.Status</span><span class="w"> </span><span class="kn">import</span> <span class="n">Status</span>
+</span></code></pre></div>
+<h3 id="add_status">add_status<a class="headerlink" href="#add_status" title="Permanent link">&para;</a></h3>
+<p>プロジェクトに状態を追加します。</p>
+<ul>
+<li><strong>API</strong>: <code>POST /api/v2/projects/:projectIdOrKey/statuses</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/add-status/">add-status</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>name</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">状態の名前</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>color</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">状態の色</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="update_status">update_status<a class="headerlink" href="#update_status" title="Permanent link">&para;</a></h3>
+<p>状態情報を更新します。</p>
+<ul>
+<li><strong>API</strong>: <code>PATCH /api/v2/projects/:projectIdOrKey/statuses/:statusId</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/update-status/">update-status</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>status_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">状態のID</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>name</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">状態の名前</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>color</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">状態の色</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="delete_status">delete_status<a class="headerlink" href="#delete_status" title="Permanent link">&para;</a></h3>
+<p>状態を削除します。紐づく課題は別の状態に付け替えられます。</p>
+<ul>
+<li><strong>API</strong>: <code>DELETE /api/v2/projects/:projectIdOrKey/statuses/:statusId</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/delete-status/">delete-status</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>status_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">状態のID</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>substitute_status_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">付け替え先の状態のID</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="update_order_of_status">update_order_of_status<a class="headerlink" href="#update_order_of_status" title="Permanent link">&para;</a></h3>
+<p>状態の表示順を更新します。</p>
+<ul>
+<li><strong>API</strong>: <code>PATCH /api/v2/projects/:projectIdOrKey/statuses/updateDisplayOrder</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/update-order-of-status/">update-order-of-status</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>status_id</code></td>
+<td style="text-align: left;"><code>List[int]</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">並び替える状態のID配列</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="team">Team（チーム）<a class="headerlink" href="#team" title="Permanent link">&para;</a></h2>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pybacklogpy.Team</span><span class="w"> </span><span class="kn">import</span> <span class="n">Team</span>
+</span></code></pre></div>
+<h3 id="get_list_of_teams">get_list_of_teams<a class="headerlink" href="#get_list_of_teams" title="Permanent link">&para;</a></h3>
+<p>チーム一覧を取得します。</p>
+<ul>
+<li><strong>API</strong>: <code>GET /api/v2/teams</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/get-list-of-teams/">get-list-of-teams</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>order</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"><code>"asc"</code> / <code>"desc"</code>（デフォルト）</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>offset</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">オフセット</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>count</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">取得上限(1-100)。デフォルト: 20</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="get_team">get_team<a class="headerlink" href="#get_team" title="Permanent link">&para;</a></h3>
+<p>チーム情報を取得します。</p>
+<ul>
+<li><strong>API</strong>: <code>GET /api/v2/teams/:teamId</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/get-team/">get-team</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>team_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">チームのID</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="add_team">add_team<a class="headerlink" href="#add_team" title="Permanent link">&para;</a></h3>
+<p>チームを追加します。</p>
+<ul>
+<li><strong>API</strong>: <code>POST /api/v2/teams</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/add-team/">add-team</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>name</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">チーム名</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>members</code></td>
+<td style="text-align: left;"><code>List[int]</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">チームに含めるユーザーID</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="update_team">update_team<a class="headerlink" href="#update_team" title="Permanent link">&para;</a></h3>
+<p>チーム情報を更新します。</p>
+<ul>
+<li><strong>API</strong>: <code>PATCH /api/v2/teams/:teamId</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/update-team/">update-team</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>team_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">チームのID</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>name</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">チーム名</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>members</code></td>
+<td style="text-align: left;"><code>List[int]</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">チームに含めるユーザーID</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="delete_team">delete_team<a class="headerlink" href="#delete_team" title="Permanent link">&para;</a></h3>
+<p>チームを削除します。</p>
+<ul>
+<li><strong>API</strong>: <code>DELETE /api/v2/teams/:teamId</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/delete-team/">delete-team</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>team_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">チームのID</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="get_team_icon">get_team_icon<a class="headerlink" href="#get_team_icon" title="Permanent link">&para;</a></h3>
+<p>チームアイコンを取得します。</p>
+<ul>
+<li><strong>API</strong>: <code>GET /api/v2/teams/:teamId/icon</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/get-team-icon/">get-team-icon</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>team_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">チームのID</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="version">Version（バージョン / マイルストーン）<a class="headerlink" href="#version" title="Permanent link">&para;</a></h2>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pybacklogpy.Version</span><span class="w"> </span><span class="kn">import</span> <span class="n">Version</span>
+</span></code></pre></div>
+<h3 id="get_version_milestone_list">get_version_milestone_list<a class="headerlink" href="#get_version_milestone_list" title="Permanent link">&para;</a></h3>
+<p>バージョン（マイルストーン）一覧を取得します。</p>
+<ul>
+<li><strong>API</strong>: <code>GET /api/v2/projects/:projectIdOrKey/versions</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/get-version-milestone-list/">get-version-milestone-list</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="add_version_milestone">add_version_milestone<a class="headerlink" href="#add_version_milestone" title="Permanent link">&para;</a></h3>
+<p>バージョン（マイルストーン）を追加します。</p>
+<ul>
+<li><strong>API</strong>: <code>POST /api/v2/projects/:projectIdOrKey/versions</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/add-version-milestone/">add-version-milestone</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>name</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">バージョン名</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>description</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">バージョンの説明</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>start_date</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">開始日 (yyyy-MM-dd)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>release_due_date</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">リリース予定日 (yyyy-MM-dd)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="update_version_milestone">update_version_milestone<a class="headerlink" href="#update_version_milestone" title="Permanent link">&para;</a></h3>
+<p>バージョン（マイルストーン）を更新します。</p>
+<ul>
+<li><strong>API</strong>: <code>PATCH /api/v2/projects/:projectIdOrKey/versions/:versionId</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/update-version-milestone/">update-version-milestone</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>version_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">バージョンのID</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>name</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">バージョン名</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>description</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">バージョンの説明</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>start_date</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">開始日 (yyyy-MM-dd)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>release_due_date</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">リリース予定日 (yyyy-MM-dd)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>archived</code></td>
+<td style="text-align: left;"><code>bool</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">アーカイブするかどうか</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="delete_version">delete_version<a class="headerlink" href="#delete_version" title="Permanent link">&para;</a></h3>
+<p>バージョン（マイルストーン）を削除します。</p>
+<ul>
+<li><strong>API</strong>: <code>DELETE /api/v2/projects/:projectIdOrKey/versions/:versionId</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/delete-version/">delete-version</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>version_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">バージョンのID</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="webhook">Webhook（ウェブフック）<a class="headerlink" href="#webhook" title="Permanent link">&para;</a></h2>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pybacklogpy.Webhook</span><span class="w"> </span><span class="kn">import</span> <span class="n">Webhook</span>
+</span></code></pre></div>
+<h3 id="get_list_of_webhooks">get_list_of_webhooks<a class="headerlink" href="#get_list_of_webhooks" title="Permanent link">&para;</a></h3>
+<p>ウェブフック一覧を取得します。</p>
+<ul>
+<li><strong>API</strong>: <code>GET /api/v2/projects/:projectIdOrKey/webhooks</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/get-list-of-webhooks/">get-list-of-webhooks</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="get_webhook">get_webhook<a class="headerlink" href="#get_webhook" title="Permanent link">&para;</a></h3>
+<p>ウェブフック情報を取得します。</p>
+<ul>
+<li><strong>API</strong>: <code>GET /api/v2/projects/:projectIdOrKey/webhooks/:webhookId</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/get-webhook/">get-webhook</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>webhook_id</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">ウェブフックのID</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="add_webhook">add_webhook<a class="headerlink" href="#add_webhook" title="Permanent link">&para;</a></h3>
+<p>ウェブフックを追加します。</p>
+<ul>
+<li><strong>API</strong>: <code>POST /api/v2/projects/:projectIdOrKey/webhooks</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/add-webhook/">add-webhook</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>name</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">ウェブフック名</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>description</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">説明</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>hook_url</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">フックURL</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>all_event</code></td>
+<td style="text-align: left;"><code>bool</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">全イベントを対象にするか</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>activity_type_ids</code></td>
+<td style="text-align: left;"><code>List[int]</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">対象のアクティビティタイプID</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="update_webhook">update_webhook<a class="headerlink" href="#update_webhook" title="Permanent link">&para;</a></h3>
+<p>ウェブフック情報を更新します。</p>
+<ul>
+<li><strong>API</strong>: <code>PATCH /api/v2/projects/:projectIdOrKey/webhooks/:webhookId</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/update-webhook/">update-webhook</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>webhook_id</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">ウェブフックのID</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>name</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">ウェブフック名</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>description</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">説明</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>hook_url</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">フックURL</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>all_event</code></td>
+<td style="text-align: left;"><code>bool</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">全イベントを対象にするか</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>activity_type_ids</code></td>
+<td style="text-align: left;"><code>List[int]</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">対象のアクティビティタイプID</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="delete_webhook">delete_webhook<a class="headerlink" href="#delete_webhook" title="Permanent link">&para;</a></h3>
+<p>ウェブフックを削除します。</p>
+<ul>
+<li><strong>API</strong>: <code>DELETE /api/v2/projects/:projectIdOrKey/webhooks/:webhookId</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/delete-webhook/">delete-webhook</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">プロジェクトのIDまたはキー</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>webhook_id</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">ウェブフックのID</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-circle-arrow-up" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4M12 16V8"/></svg>
+  ページトップへ戻る
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="フッター" >
+        
+          
+          <a href="../document/" class="md-footer__link md-footer__link--prev" aria-label="前: Document（ドキュメント）">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7M19 12H5"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                前
+              </span>
+              <div class="md-ellipsis">
+                Document（ドキュメント）
+              </div>
+            </div>
+          </a>
+        
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 PyBacklogPy contributors
+
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      <script id="__config" type="application/json">{"annotate":null,"base":"../..","features":["content.code.copy","content.code.annotate","navigation.footer","navigation.indexes","navigation.instant","navigation.sections","navigation.top","navigation.tracking","search.highlight","content.tabs.link"],"search":"../../assets/javascripts/workers/search.e2d2d235.min.js","tags":null,"translations":{"clipboard.copied":"コピーしました","clipboard.copy":"クリップボードへコピー","search.result.more.one":"このページ内にもう1件見つかりました","search.result.more.other":"このページ内にあと#件見つかりました","search.result.none":"何も見つかりませんでした","search.result.one":"1件見つかりました","search.result.other":"#件見つかりました","search.result.placeholder":"検索キーワードを入力してください","search.result.term.missing":"検索に含まれない","select.version":"バージョン切り替え"},"version":null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.16f8adc2.min.js"></script>
+      
+    
+  </body>
+</html>

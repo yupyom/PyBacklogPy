@@ -1,0 +1,1889 @@
+
+<!doctype html>
+<html lang="ja" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Backlog API v2 用 Python ラッパーライブラリ">
+      
+      
+      
+      
+        <link rel="prev" href="../issue/">
+      
+      
+        <link rel="next" href="../git/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.0.24">
+    
+    
+      
+        <title>Wiki - PyBacklogPy V2</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../../assets/stylesheets/modern/main.28978c9b.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/modern/palette.dfe2e883.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,a=__md_scope)=>JSON.parse(t.getItem(a.pathname+"."+e)),__md_set=(e,t,a=localStorage,_=__md_scope)=>{try{a.setItem(_.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#wiki" class="md-skip">
+          コンテンツにスキップ
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="ヘッダー">
+    <a href="../.." title="PyBacklogPy V2" class="md-header__button md-logo" aria-label="PyBacklogPy V2" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 7v14M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            PyBacklogPy V2
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Wiki
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="ダークモードに切替"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="ダークモードに切替" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="ライトモードに切替"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="ライトモードに切替" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="検索">
+  <button type="button" class="md-search__button">
+    検索
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="ナビゲーション" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="PyBacklogPy V2" class="md-nav__button md-logo" aria-label="PyBacklogPy V2" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 7v14M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+
+    </a>
+    PyBacklogPy V2
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-rocket" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+    ホーム
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../getting-started/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 7v14M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+    はじめに
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-library" viewBox="0 0 24 24"><path d="m16 6 4 14M12 6v14M8 8v12M4 4v16"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+    API リファレンス
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    API リファレンス
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../space/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Space（スペース）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../user/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User（ユーザー）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../project/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Project（プロジェクト）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../issue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Issue（課題）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wiki
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wiki
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="目次">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目次
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#wiki_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wiki クラス
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Wiki クラス">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_wiki_page_list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_wiki_page_list
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_wiki_page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_wiki_page
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#add_wiki_page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        add_wiki_page
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#update_wiki_page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        update_wiki_page
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_wiki_page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_wiki_page
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#count_wiki_page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        count_wiki_page
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_wiki_page_tag_list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_wiki_page_tag_list
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_wiki_page_history" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_wiki_page_history
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_wiki_page_star" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_wiki_page_star
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wikiattachment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        WikiAttachment クラス
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="WikiAttachment クラス">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#attach_file_to_wiki" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        attach_file_to_wiki
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_list_of_wiki_attachments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_list_of_wiki_attachments
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_wiki_page_attachment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_wiki_page_attachment
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#remove_wiki_attachment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        remove_wiki_attachment
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wikisharedfile" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        WikiSharedFile クラス
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="WikiSharedFile クラス">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_list_of_shared_files_on_wiki" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_list_of_shared_files_on_wiki
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#link_shared_files_to_wiki" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        link_shared_files_to_wiki
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#remove_link_to_shared_file_from_wiki" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        remove_link_to_shared_file_from_wiki
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../git/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Git リポジトリ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pullrequest/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PullRequest（プルリクエスト）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../notification/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notification（お知らせ）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../star/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Star（スター）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../watch/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Watch（ウォッチ）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../document/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Document（ドキュメント）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../others/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    その他
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="目次">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目次
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#wiki_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wiki クラス
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Wiki クラス">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_wiki_page_list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_wiki_page_list
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_wiki_page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_wiki_page
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#add_wiki_page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        add_wiki_page
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#update_wiki_page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        update_wiki_page
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#delete_wiki_page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        delete_wiki_page
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#count_wiki_page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        count_wiki_page
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_wiki_page_tag_list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_wiki_page_tag_list
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_wiki_page_history" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_wiki_page_history
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_wiki_page_star" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_wiki_page_star
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wikiattachment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        WikiAttachment クラス
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="WikiAttachment クラス">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#attach_file_to_wiki" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        attach_file_to_wiki
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_list_of_wiki_attachments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_list_of_wiki_attachments
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_wiki_page_attachment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_wiki_page_attachment
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#remove_wiki_attachment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        remove_wiki_attachment
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wikisharedfile" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        WikiSharedFile クラス
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="WikiSharedFile クラス">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_list_of_shared_files_on_wiki" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_list_of_shared_files_on_wiki
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#link_shared_files_to_wiki" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        link_shared_files_to_wiki
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#remove_link_to_shared_file_from_wiki" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        remove_link_to_shared_file_from_wiki
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+<h1 id="wiki">Wiki<a class="headerlink" href="#wiki" title="Permanent link">&para;</a></h1>
+<p><code>pybacklogpy.Wiki</code> モジュール — Wiki ページ・添付ファイル・共有ファイルの管理</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pybacklogpy.Wiki</span><span class="w"> </span><span class="kn">import</span> <span class="n">Wiki</span><span class="p">,</span> <span class="n">WikiAttachment</span><span class="p">,</span> <span class="n">WikiSharedFile</span>
+</span></code></pre></div>
+<h2 id="wiki_1">Wiki クラス<a class="headerlink" href="#wiki_1" title="Permanent link">&para;</a></h2>
+<h3 id="get_wiki_page_list">get_wiki_page_list<a class="headerlink" href="#get_wiki_page_list" title="Permanent link">&para;</a></h3>
+<p>Wiki ページ一覧を取得します。</p>
+<ul>
+<li><strong>API</strong>: <code>GET /api/v2/wikis</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/get-wiki-page-list/">get-wiki-page-list</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">プロジェクトのID または プロジェクトキー</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>keyword</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">検索キーワード</td>
+</tr>
+</tbody>
+</table>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">wiki</span> <span class="o">=</span> <span class="n">Wiki</span><span class="p">(</span><span class="n">config</span><span class="p">)</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="n">response</span> <span class="o">=</span> <span class="n">wiki</span><span class="o">.</span><span class="n">get_wiki_page_list</span><span class="p">(</span><span class="n">project_id_or_key</span><span class="o">=</span><span class="s1">&#39;PROJECT&#39;</span><span class="p">)</span>
+</span></code></pre></div>
+<hr />
+<h3 id="get_wiki_page">get_wiki_page<a class="headerlink" href="#get_wiki_page" title="Permanent link">&para;</a></h3>
+<p>Wiki ページ情報を取得します。</p>
+<ul>
+<li><strong>API</strong>: <code>GET /api/v2/wikis/:wikiId</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/get-wiki-page/">get-wiki-page</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>wiki_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">WikiページのID</td>
+</tr>
+</tbody>
+</table>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="n">response</span> <span class="o">=</span> <span class="n">wiki</span><span class="o">.</span><span class="n">get_wiki_page</span><span class="p">(</span><span class="n">wiki_id</span><span class="o">=</span><span class="mi">12345</span><span class="p">)</span>
+</span></code></pre></div>
+<hr />
+<h3 id="add_wiki_page">add_wiki_page<a class="headerlink" href="#add_wiki_page" title="Permanent link">&para;</a></h3>
+<p>Wiki ページを追加します。</p>
+<ul>
+<li><strong>API</strong>: <code>POST /api/v2/wikis</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/add-wiki-page/">add-wiki-page</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">プロジェクトのID</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>name</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">ページ名</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>content</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">ページの内容</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>mail_notify</code></td>
+<td style="text-align: left;"><code>bool</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">ページの追加をメールで通知する場合はtrue</td>
+</tr>
+</tbody>
+</table>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="n">response</span> <span class="o">=</span> <span class="n">wiki</span><span class="o">.</span><span class="n">add_wiki_page</span><span class="p">(</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>    <span class="n">project_id</span><span class="o">=</span><span class="mi">12345</span><span class="p">,</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>    <span class="n">name</span><span class="o">=</span><span class="s1">&#39;新しいページ&#39;</span><span class="p">,</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>    <span class="n">content</span><span class="o">=</span><span class="s1">&#39;# はじめに</span><span class="se">\n</span><span class="s1">これはテストページです。&#39;</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="p">)</span>
+</span></code></pre></div>
+<hr />
+<h3 id="update_wiki_page">update_wiki_page<a class="headerlink" href="#update_wiki_page" title="Permanent link">&para;</a></h3>
+<p>Wiki ページ情報を更新します。</p>
+<ul>
+<li><strong>API</strong>: <code>PATCH /api/v2/wikis/:wikiId</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/update-wiki-page/">update-wiki-page</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>wiki_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">WikiページのID</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>name</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">ページ名</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>content</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">ページの内容</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>mail_notify</code></td>
+<td style="text-align: left;"><code>bool</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">ページの更新をメールで通知する場合はtrue（デフォルト: false）</td>
+</tr>
+</tbody>
+</table>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="n">response</span> <span class="o">=</span> <span class="n">wiki</span><span class="o">.</span><span class="n">update_wiki_page</span><span class="p">(</span><span class="n">wiki_id</span><span class="o">=</span><span class="mi">12345</span><span class="p">,</span> <span class="n">content</span><span class="o">=</span><span class="s1">&#39;更新した内容&#39;</span><span class="p">)</span>
+</span></code></pre></div>
+<hr />
+<h3 id="delete_wiki_page">delete_wiki_page<a class="headerlink" href="#delete_wiki_page" title="Permanent link">&para;</a></h3>
+<p>Wiki ページを削除します。</p>
+<ul>
+<li><strong>API</strong>: <code>DELETE /api/v2/wikis/:wikiId</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/delete-wiki-page/">delete-wiki-page</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>wiki_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">WikiページのID</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>mail_notify</code></td>
+<td style="text-align: left;"><code>bool</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">ページの削除をメールで通知する場合はtrue</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="count_wiki_page">count_wiki_page<a class="headerlink" href="#count_wiki_page" title="Permanent link">&para;</a></h3>
+<p>Wiki ページ数を取得します。</p>
+<ul>
+<li><strong>API</strong>: <code>GET /api/v2/wikis/count</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/count-wiki-page/">count-wiki-page</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">プロジェクトのID または プロジェクトキー</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="get_wiki_page_tag_list">get_wiki_page_tag_list<a class="headerlink" href="#get_wiki_page_tag_list" title="Permanent link">&para;</a></h3>
+<p>Wiki ページのタグ一覧を取得します。</p>
+<ul>
+<li><strong>API</strong>: <code>GET /api/v2/wikis/tags</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/get-wiki-page-tag-list/">get-wiki-page-tag-list</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>project_id_or_key</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">プロジェクトのID または プロジェクトキー</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="get_wiki_page_history">get_wiki_page_history<a class="headerlink" href="#get_wiki_page_history" title="Permanent link">&para;</a></h3>
+<p>Wiki ページの更新履歴一覧を取得します。</p>
+<ul>
+<li><strong>API</strong>: <code>GET /api/v2/wikis/:wikiId/history</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/get-wiki-page-history/">get-wiki-page-history</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>wiki_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">WikiページのID</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>min_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">最小ID</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>max_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">最大ID</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>count</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">取得上限(1-100)。デフォルト: 20</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>order</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"><code>"asc"</code> / <code>"desc"</code>（デフォルト）</td>
+</tr>
+</tbody>
+</table>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="n">response</span> <span class="o">=</span> <span class="n">wiki</span><span class="o">.</span><span class="n">get_wiki_page_history</span><span class="p">(</span><span class="n">wiki_id</span><span class="o">=</span><span class="mi">12345</span><span class="p">,</span> <span class="n">count</span><span class="o">=</span><span class="mi">50</span><span class="p">)</span>
+</span></code></pre></div>
+<hr />
+<h3 id="get_wiki_page_star">get_wiki_page_star<a class="headerlink" href="#get_wiki_page_star" title="Permanent link">&para;</a></h3>
+<p>Wiki ページのスター一覧を取得します。</p>
+<ul>
+<li><strong>API</strong>: <code>GET /api/v2/wikis/:wikiId/stars</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/get-wiki-page-star/">get-wiki-page-star</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>wiki_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">WikiページのID</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="wikiattachment">WikiAttachment クラス<a class="headerlink" href="#wikiattachment" title="Permanent link">&para;</a></h2>
+<h3 id="attach_file_to_wiki">attach_file_to_wiki<a class="headerlink" href="#attach_file_to_wiki" title="Permanent link">&para;</a></h3>
+<p>Wiki ページにファイルを添付します。</p>
+<ul>
+<li><strong>API</strong>: <code>POST /api/v2/wikis/:wikiId/attachments</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/attach-file-to-wiki/">attach-file-to-wiki</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>wiki_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">WikiページのID</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>attachment_id</code></td>
+<td style="text-align: left;"><code>List[int]</code></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;">添付ファイルの送信APIが返すID</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="get_list_of_wiki_attachments">get_list_of_wiki_attachments<a class="headerlink" href="#get_list_of_wiki_attachments" title="Permanent link">&para;</a></h3>
+<p>Wiki ページの添付ファイル一覧を取得します。</p>
+<ul>
+<li><strong>API</strong>: <code>GET /api/v2/wikis/:wikiId/attachments</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/get-list-of-wiki-attachments/">get-list-of-wiki-attachments</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>wiki_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">WikiページのID</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="get_wiki_page_attachment">get_wiki_page_attachment<a class="headerlink" href="#get_wiki_page_attachment" title="Permanent link">&para;</a></h3>
+<p>Wiki ページの添付ファイルをダウンロードします。</p>
+<ul>
+<li><strong>API</strong>: <code>GET /api/v2/wikis/:wikiId/attachments/:attachmentId</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/get-wiki-page-attachment/">get-wiki-page-attachment</a></li>
+<li><strong>戻り値</strong>: <code>Tuple[str, Response]</code>（保存先パス, レスポンス）</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>wiki_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">WikiページのID</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>attachment_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">添付ファイルのID</td>
+</tr>
+</tbody>
+</table>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="n">wiki_attachment</span> <span class="o">=</span> <span class="n">WikiAttachment</span><span class="p">(</span><span class="n">config</span><span class="p">)</span>
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="n">filepath</span><span class="p">,</span> <span class="n">response</span> <span class="o">=</span> <span class="n">wiki_attachment</span><span class="o">.</span><span class="n">get_wiki_page_attachment</span><span class="p">(</span><span class="n">wiki_id</span><span class="o">=</span><span class="mi">12345</span><span class="p">,</span> <span class="n">attachment_id</span><span class="o">=</span><span class="mi">67890</span><span class="p">)</span>
+</span></code></pre></div>
+<hr />
+<h3 id="remove_wiki_attachment">remove_wiki_attachment<a class="headerlink" href="#remove_wiki_attachment" title="Permanent link">&para;</a></h3>
+<p>Wiki ページの添付ファイルを削除します。</p>
+<ul>
+<li><strong>API</strong>: <code>DELETE /api/v2/wikis/:wikiId/attachments/:attachmentId</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/remove-wiki-attachment/">remove-wiki-attachment</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>wiki_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">WikiページのID</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>attachment_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">添付ファイルのID</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="wikisharedfile">WikiSharedFile クラス<a class="headerlink" href="#wikisharedfile" title="Permanent link">&para;</a></h2>
+<h3 id="get_list_of_shared_files_on_wiki">get_list_of_shared_files_on_wiki<a class="headerlink" href="#get_list_of_shared_files_on_wiki" title="Permanent link">&para;</a></h3>
+<p>Wiki ページの共有ファイル一覧を取得します。</p>
+<ul>
+<li><strong>API</strong>: <code>GET /api/v2/wikis/:wikiId/sharedFiles</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/get-list-of-shared-files-on-wiki/">get-list-of-shared-files-on-wiki</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>wiki_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">WikiページのID</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="link_shared_files_to_wiki">link_shared_files_to_wiki<a class="headerlink" href="#link_shared_files_to_wiki" title="Permanent link">&para;</a></h3>
+<p>Wiki ページに共有ファイルをリンクします。</p>
+<ul>
+<li><strong>API</strong>: <code>POST /api/v2/wikis/:wikiId/sharedFiles</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/link-shared-files-to-wiki/">link-shared-files-to-wiki</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>wiki_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">WikiページのID</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>file_id</code></td>
+<td style="text-align: left;"><code>List[int]</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">共有ファイルのID</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="remove_link_to_shared_file_from_wiki">remove_link_to_shared_file_from_wiki<a class="headerlink" href="#remove_link_to_shared_file_from_wiki" title="Permanent link">&para;</a></h3>
+<p>Wiki ページの共有ファイルのリンクを解除します。</p>
+<ul>
+<li><strong>API</strong>: <code>DELETE /api/v2/wikis/:wikiId/sharedFiles/:fileId</code></li>
+<li><strong>ドキュメント</strong>: <a href="https://developer.nulab.com/ja/docs/backlog/api/2/remove-link-to-shared-file-from-wiki/">remove-link-to-shared-file-from-wiki</a></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">引数</th>
+<th style="text-align: left;">型</th>
+<th style="text-align: center;">必須</th>
+<th style="text-align: left;">説明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>wiki_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">WikiページのID</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>file_id</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: center;"><img alt="✅" class="twemoji" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@16.0.1/assets/svg/2705.svg" title=":white_check_mark:" /></td>
+<td style="text-align: left;">共有ファイルのID</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-circle-arrow-up" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4M12 16V8"/></svg>
+  ページトップへ戻る
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="フッター" >
+        
+          
+          <a href="../issue/" class="md-footer__link md-footer__link--prev" aria-label="前: Issue（課題）">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7M19 12H5"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                前
+              </span>
+              <div class="md-ellipsis">
+                Issue（課題）
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../git/" class="md-footer__link md-footer__link--next" aria-label="次: Git リポジトリ">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                次
+              </span>
+              <div class="md-ellipsis">
+                Git リポジトリ
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 PyBacklogPy contributors
+
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      <script id="__config" type="application/json">{"annotate":null,"base":"../..","features":["content.code.copy","content.code.annotate","navigation.footer","navigation.indexes","navigation.instant","navigation.sections","navigation.top","navigation.tracking","search.highlight","content.tabs.link"],"search":"../../assets/javascripts/workers/search.e2d2d235.min.js","tags":null,"translations":{"clipboard.copied":"コピーしました","clipboard.copy":"クリップボードへコピー","search.result.more.one":"このページ内にもう1件見つかりました","search.result.more.other":"このページ内にあと#件見つかりました","search.result.none":"何も見つかりませんでした","search.result.one":"1件見つかりました","search.result.other":"#件見つかりました","search.result.placeholder":"検索キーワードを入力してください","search.result.term.missing":"検索に含まれない","select.version":"バージョン切り替え"},"version":null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.16f8adc2.min.js"></script>
+      
+    
+  </body>
+</html>
